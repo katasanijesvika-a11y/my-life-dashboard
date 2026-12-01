@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">My Life Dashboard</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Routine</string>
+    <string name="nav_fitness">Fitness</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_nutrition">Fuel</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Profile</string>
+    <string name="cd_profile_settings">Open profile and settings</string>
+    <string name="cd_progress_analytics">Open progress charts</string>
+    <string name="cd_add_item">Add new item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_anime_backdrop">Anime atmospheric background</string>
+    <string name="widget_water_name">Water Intake Tracker</string>
+    <string name="widget_water_title">WATER INTAKE</string>
+    <string name="widget_water_description">Log glasses of water and track progress toward your daily hydration goal.</string>
+    <string name="widget_water_add_glass">+1 Glass (250ml)</string>
+    <string name="widget_water_sub_glass">-1 Glass</string>
+</resources>

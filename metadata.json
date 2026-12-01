@@ -1,0 +1,6 @@
+{
+  "name": "My Life Dashboard",
+  "description": "Anime-inspired personal life dashboard for daily routines, habits, fitness, study planning, nutrition, hydration, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
